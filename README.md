@@ -1,27 +1,28 @@
-# System Design
+<h1 align="center">System Design</h1>
+<h3 align="center">Study notes and roadmap</h3>
 
-Esse repositório foi criado com o propósito de reunir documentações, tutoriais, aulas e outros recursos para fins educacionais relacionados a `System Design`.
+Study notes on system design: a checklist that follows [roadmap.sh/system-design](https://roadmap.sh/system-design), translated and adapted as a study guide.
 
-O conteúdo está organizado seguindo como roadmap principal o [roadmap.sh/system-design](https://roadmap.sh/system-design), traduzido e adaptado para servir como guia de estudo.
+**Status:** just started. Only the introduction is written (in Portuguese); the other items are a plan.
 
-## Sumário
+## Contents
 
-1. [Introdução](./roadmap/01_Introduction.md)
-- [ ] 2. Performance vs Escalabilidade
-- [ ] 3. Latência vs Throughput
-- [ ] 4. Disponibilidade vs Consistência
-  - Teorema CAP
-    - AP — Disponibilidade + Tolerância a Partição
-    - CP — Consistência + Tolerância a Partição
-  - Padrões de Consistência
-    - Consistência Fraca
-    - Consistência Eventual
-    - Consistência Forte
-  - Padrões de Disponibilidade
+1. [Introduction](./roadmap/01_Introduction.md)
+- [ ] 2. Performance vs Scalability
+- [ ] 3. Latency vs Throughput
+- [ ] 4. Availability vs Consistency
+  - CAP theorem
+    - AP — Availability + Partition tolerance
+    - CP — Consistency + Partition tolerance
+  - Consistency patterns
+    - Weak consistency
+    - Eventual consistency
+    - Strong consistency
+  - Availability patterns
     - Fail-Over (Active-Active, Active-Passive)
-    - Replicação (Master-Slave, Master-Master)
-    - Disponibilidade em Números (99.9%, 99.99%)
-    - Disponibilidade em Paralelo vs Sequencial
+    - Replication (Master-Slave, Master-Master)
+    - Availability in numbers (99.9%, 99.99%)
+    - Availability in parallel vs in sequence
 - [ ] 5. Background Jobs
   - Event-Driven
   - Schedule Driven
@@ -32,7 +33,7 @@ O conteúdo está organizado seguindo como roadmap principal o [roadmap.sh/syste
   - Pull CDNs
 - [ ] 8. Load Balancers
   - Load Balancer vs Reverse Proxy
-  - Algoritmos de Load Balancing
+  - Load balancing algorithms
   - Layer 7 Load Balancing
   - Layer 4 Load Balancing
   - Horizontal Scaling
@@ -72,7 +73,6 @@ O conteúdo está organizado seguindo como roadmap principal o [roadmap.sh/syste
   - HTTP, TCP, UDP
   - Idempotent Operations
   - RPC, REST, gRPC, GraphQL
-  - 📁 [Design de APIs](./personal_roadmap/01_Design_de_APIs/README.md)
 - [ ] 14. Performance Antipatterns
   - Busy Database
   - Busy Frontend
